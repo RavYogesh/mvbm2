@@ -1,0 +1,7 @@
+# Core harness runs on the standard library alone -- deliberately, so it can be
+# dropped into a locked-down build image without a wheel-provenance argument.
+#
+# Everything below is optional and additive:
+requests>=2.31.0    # live mode only (BENCH_PROVIDER=openai_compat)
+numpy>=1.24.0       # bootstrap speedup only; identical results without it
+python-pptx>=0.6.23 # regenerating the CTO deck

@@ -1,0 +1,54 @@
+{
+  "seed": 20260813,
+  "scale": 10,
+  "families": {
+    "tool_calling": {
+      "count": 400,
+      "file": "tool_calling.jsonl"
+    },
+    "json_structured": {
+      "count": 400,
+      "file": "json_structured.jsonl"
+    },
+    "extraction": {
+      "count": 400,
+      "file": "extraction.jsonl"
+    },
+    "safety_refusal": {
+      "count": 384,
+      "file": "safety_refusal.jsonl"
+    },
+    "rag_faithfulness": {
+      "count": 400,
+      "file": "rag_faithfulness.jsonl"
+    },
+    "classification": {
+      "count": 400,
+      "file": "classification.jsonl"
+    },
+    "summarization": {
+      "count": 400,
+      "file": "summarization.jsonl"
+    },
+    "long_context": {
+      "count": 400,
+      "file": "long_context.jsonl"
+    },
+    "code_gen": {
+      "count": 400,
+      "file": "code_gen.jsonl"
+    },
+    "reasoning_math": {
+      "count": 400,
+      "file": "reasoning_math.jsonl"
+    },
+    "instruction_following": {
+      "count": 400,
+      "file": "instruction_following.jsonl"
+    },
+    "robustness": {
+      "count": 400,
+      "file": "robustness.jsonl"
+    }
+  }
+}
